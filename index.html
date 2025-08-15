@@ -1,0 +1,834 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qarbonn - Capture. Convert. Cement the Future.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Raleway:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.header-main {
+  background-color: var(--color-dark-secondary);
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+.header-logo img {
+  width: 84px;
+  height: 44px;
+}
+.header-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.header-nav a {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--color-light-primary);
+  transition: opacity 0.3s;
+}
+.header-nav a:hover {
+  opacity: 0.8;
+}
+.button-outline {
+  border: 2px solid var(--color-light-primary);
+  border-radius: 100px;
+  padding: 4px 10px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: var(--color-light-primary);
+  transition: background-color 0.3s, color 0.3s;
+}
+.button-outline:hover {
+  background-color: var(--color-light-primary);
+  color: var(--color-dark-secondary);
+}
+
+@media (max-width: 991px) {
+  .header-nav {
+    display: none; /* Simple responsive solution: hide nav on smaller screens */
+  }
+}
+
+/* CSS for section section:hero */
+.hero-section {
+  background-image: url('images/d60697c467966d02f4d221a01f968afe06cc0fb6.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 900px;
+  color: var(--color-light-primary);
+}
+.hero-container {
+  display: flex;
+  justify-content: center;
+}
+.hero-content {
+  text-align: center;
+  max-width: 768px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.hero-heading {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 72px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+.hero-subheading {
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0;
+}
+@media (max-width: 767px) {
+  .hero-section {
+    min-height: 600px;
+  }
+  .hero-heading {
+    font-size: 48px;
+  }
+  .hero-subheading {
+    font-size: 16px;
+  }
+}
+
+/* CSS for section section:about */
+#about {
+  background-color: var(--color-dark-secondary);
+}
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  justify-content: center;
+}
+.about-icon {
+  width: 48px;
+  height: 48px;
+}
+.about-heading {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 44px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+.about-text {
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0;
+}
+@media (max-width: 991px) {
+  .about-image {
+    order: -1;
+  }
+}
+
+/* CSS for section section:why-now */
+#why-now {
+  background-color: var(--color-light-secondary);
+  color: var(--color-dark-primary);
+}
+.why-now-content {
+  max-width: 768px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.why-now-heading {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+.why-now-text {
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0;
+}
+@media (max-width: 767px) {
+  .why-now-heading {
+    font-size: 40px;
+  }
+}
+
+/* CSS for section section:how-it-works */
+#how-it-works {
+  background-color: var(--color-light-primary);
+  color: var(--color-dark-primary);
+  padding-top: 112px;
+  padding-bottom: 0; /* Adjusted padding */
+}
+.how-it-works-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.how-it-works-heading {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 44px;
+  line-height: 1.2;
+  margin: 0;
+}
+.how-it-works-text {
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0;
+}
+.how-it-works-features {
+  display: flex;
+  gap: 24px;
+  padding-top: 8px;
+}
+.feature-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+.feature-icon {
+  width: 48px;
+  height: 48px;
+}
+.feature-text-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.feature-heading {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.4;
+  margin: 0;
+}
+.feature-text {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+}
+.how-it-works-process {
+    background-color: var(--color-dark-primary);
+    color: var(--color-light-primary);
+    margin-left: -64px;
+    margin-right: -64px;
+    padding-left: 64px;
+    padding-right: 64px;
+    margin-top: 112px;
+}
+.process-title {
+    max-width: 768px;
+    margin: 0 auto 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.process-heading {
+    font-family: var(--font-secondary);
+    font-size: 52px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 0;
+}
+.process-subheading {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+}
+.process-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 32px;
+}
+.process-card {
+    border: 2px solid var(--color-light-primary);
+    border-radius: 32px;
+    overflow: hidden;
+    display: flex;
+}
+.card-large {
+    flex-direction: row;
+}
+.card-small {
+    flex-direction: column;
+}
+.card-content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+}
+.card-heading {
+    font-family: var(--font-secondary);
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 0;
+}
+.card-text {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+}
+.card-image-large {
+    width: 320px;
+    height: 100%;
+    object-fit: cover;
+}
+.card-image-small {
+    width: 100%;
+    height: 171px;
+    object-fit: cover;
+}
+
+@media (max-width: 1199px) {
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+    .card-large {
+        flex-direction: column;
+    }
+    .card-image-large {
+        width: 100%;
+        height: 250px;
+    }
+}
+@media (max-width: 991px) {
+    .how-it-works-features {
+        flex-direction: column;
+    }
+    .how-it-works-process {
+        margin-left: -32px;
+        margin-right: -32px;
+        padding-left: 32px;
+        padding-right: 32px;
+    }
+}
+@media (max-width: 767px) {
+    .how-it-works-process {
+        margin-left: -20px;
+        margin-right: -20px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+/* CSS for section section:benefits */
+#benefits {
+  background-color: var(--color-light-primary);
+  color: var(--color-dark-primary);
+}
+.benefits-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  justify-content: center;
+}
+.benefits-heading {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 44px;
+  line-height: 1.2;
+  margin: 0;
+}
+.benefits-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.benefits-list li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.benefits-list img {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+@media (max-width: 991px) {
+  .benefits-image {
+    order: -1;
+  }
+}
+
+/* CSS for section section:partners */
+.partners-section {
+  background-image: url('images/594a661ec45e26557906fac90f587b5b82e173ec.png');
+  background-size: cover;
+  background-position: center;
+  color: var(--color-light-primary);
+}
+.partners-heading {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 52px;
+  line-height: 1.2;
+  margin: 0;
+}
+.partners-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.partners-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.partners-list img {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+/* CSS for section section:cta */
+.cta-section {
+  background-color: var(--color-light-secondary);
+  color: var(--color-dark-primary);
+}
+.cta-section .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+.cta-heading {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 72px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: 0;
+  max-width: 900px;
+}
+.button-cta {
+  background-color: var(--color-accent);
+  color: var(--color-dark-primary);
+  border: 1px solid var(--color-accent);
+  border-radius: 100px;
+  padding: 6px 12px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  display: inline-block;
+  transition: opacity 0.3s;
+}
+.button-cta:hover {
+  opacity: 0.85;
+}
+@media (max-width: 767px) {
+  .cta-heading {
+    font-size: 48px;
+  }
+}
+
+/* CSS for section section:contact */
+#contact {
+  background-color: var(--color-dark-secondary);
+}
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.contact-top-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+.contact-heading {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 52px;
+  line-height: 1.2;
+  margin: 0;
+}
+.contact-info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.contact-info-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.contact-info-item img {
+  width: 24px;
+  height: 24px;
+  margin-top: 4px;
+}
+.contact-info-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.contact-info-text h3 {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.4;
+  margin: 0;
+}
+.contact-info-text p, .contact-info-text a {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+}
+.contact-info-text a {
+  text-decoration: underline;
+}
+.contact-map-image img {
+  border-radius: 40px;
+  width: 100%;
+}
+@media (max-width: 991px) {
+  .contact-top-content {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+/* CSS for section section:footer */
+.footer-section {
+  background-color: var(--color-dark-primary);
+  padding: 80px 0;
+}
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+.footer-logo img {
+  width: 84px;
+  height: 44px;
+}
+.footer-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.footer-nav a {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  transition: opacity 0.3s;
+}
+.footer-nav a:hover {
+  opacity: 0.8;
+}
+.footer-divider {
+  border: none;
+  height: 2px;
+  background-color: var(--color-light-primary);
+  width: 100%;
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.footer-copyright, .footer-legal-links a {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 0;
+}
+.footer-legal-links {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.footer-legal-links a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 767px) {
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<section id="header">
+  <header class="header-main">
+    <div class="container header-container">
+      <a href="#" class="header-logo">
+        <img src="images/cc4d5c7126ae69c2a3402fac14d39920d959a843.png" alt="Company Logo">
+      </a>
+      <nav class="header-nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#why-now">Why Now</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#benefits">Benefits</a></li>
+          <li><a href="#partners">Industries</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#contact" class="button-outline">Contact Us</a>
+      </div>
+    </div>
+  </header>
+</section>
+<section id="hero" class="hero-section">
+  <div class="container hero-container">
+    <div class="hero-content">
+      <h1 class="hero-heading">Capture. Convert.<br>Cement the Future.</h1>
+      <p class="hero-subheading">We turn cement production from one of the world’s largest CO₂ emitters into one of its most powerful carbon sinks while making cement stronger and longer-lasting.</p>
+    </div>
+  </div>
+</section>
+<section id="about" class="section-padding">
+  <div class="container">
+    <div class="grid-2-col">
+      <div class="about-content">
+        <img src="images/9204_62426.svg" alt="Icon" class="about-icon">
+        <h2 class="about-heading">About Us</h2>
+        <p class="about-text">Qarbonn is transforming the cement industry by turning industrial CO₂ emissions into stronger, more durable cement products. Our breakthrough process captures carbon directly from cement manufacturing and locks it into the cement itself, reducing emissions while improving performance.</p>
+      </div>
+      <div class="about-image">
+        <img src="images/396249b8f263f8f9e5497b0f67e1e7b1e6837492.png" alt="Cityscape and nature collage" style="border-radius: 40px; width: 100%; height: 100%; object-fit: cover;">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="why-now" class="section-padding">
+  <div class="container">
+    <div class="why-now-content">
+      <h2 class="why-now-heading">Why Now</h2>
+      <p class="why-now-text">Cement manufacturing accounts for nearly 8% of global CO₂ emissions. Demand for cement is rising, but so is the urgency to cut emissions. Qarbonn’s technology integrates carbon capture directly into production, removing the need for costly storage and creating a better product in the process.</p>
+    </div>
+  </div>
+</section>
+<section id="how-it-works" class="section-padding">
+  <div class="container">
+    <div class="grid-2-col">
+      <div class="how-it-works-image">
+        <img src="images/2c8b36fa7709353ab3d6cd323095a866939e9a28.png" alt="Hands holding cement powder" style="border-radius: 40px; width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <div class="how-it-works-content">
+        <h2 class="how-it-works-heading">Why Cement Needs to Change</h2>
+        <p class="how-it-works-text">Cement is everywhere, roads, bridges, skyscrapers, homes. But making it releases massive amounts of CO₂. Traditional carbon capture systems add cost, complexity, and still leave the problem of what to do with the captured carbon.</p>
+        <div class="how-it-works-features">
+          <div class="feature-item">
+            <img src="images/9204_62441.svg" alt="Challenge Icon" class="feature-icon">
+            <div class="feature-text-content">
+              <h3 class="feature-heading">The Challenge</h3>
+              <p class="feature-text">Cement production contributes to massive CO₂ emissions, demanding immediate and effective solutions.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <img src="images/9204_62446.svg" alt="Solutions Icon" class="feature-icon">
+            <div class="feature-text-content">
+              <h3 class="feature-heading">Current Solutions</h3>
+              <p class="feature-text">Traditional carbon capture methods are costly and leave unresolved issues with captured carbon.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="how-it-works-process section-padding">
+        <div class="process-title text-center">
+            <h2 class="process-heading">How It Works</h2>
+            <p class="process-subheading">Transforming emissions into sustainable solutions</p>
+        </div>
+        <div class="process-grid">
+            <div class="process-card card-large">
+                <div class="card-content">
+                    <h3 class="card-heading">Capture</h3>
+                    <p class="card-text">Stopping emissions at the source.</p>
+                </div>
+                <img src="images/7d4d9c4f08297ba0ca51d6665edd1ce8d6ec4601.png" alt="Capture process" class="card-image-large">
+            </div>
+            <div class="process-card card-small">
+                <div class="card-content">
+                    <h3 class="card-heading">Convert</h3>
+                    <p class="card-text">Turning waste into strength.</p>
+                </div>
+                <img src="images/724f297ac4b8f7a63e36ad68190ca8812240e247.png" alt="Convert process" class="card-image-small">
+            </div>
+            <div class="process-card card-small">
+                <div class="card-content">
+                    <h3 class="card-heading">Cement</h3>
+                    <p class="card-text">Building resilience that lasts.</p>
+                </div>
+                <img src="images/bf2b2b613b1402f659251a41c2281680c3dfd13c.png" alt="Cement product" class="card-image-small">
+            </div>
+        </div>
+    </div>
+  </div>
+</section>
+<section id="benefits" class="section-padding">
+  <div class="container">
+    <div class="grid-2-col">
+      <div class="benefits-content">
+        <h2 class="benefits-heading">Benefits</h2>
+        <ul class="benefits-list">
+          <li><img src="images/9204_62863.svg" alt="Icon"><span>Two Wins in One – Cuts emissions while enhancing cement performance.</span></li>
+          <li><img src="images/9204_62867.svg" alt="Icon"><span>Zero Carbon Waste – Permanently locked in for the life of the structure.</span></li>
+          <li><img src="images/9204_62871.svg" alt="Icon"><span>Energy-Smart – Powered by the plant’s own waste heat.</span></li>
+          <li><img src="images/9204_62875.svg" alt="Icon"><span>Built to Last – Greater resistance to salt, corrosion, and weathering.</span></li>
+        </ul>
+      </div>
+      <div class="benefits-image">
+        <img src="images/8e0fc837208e75ccecdfc9aa4a69b20e9ecab421.png" alt="Cement truck and lab equipment" style="border-radius: 40px; width: 100%; height: 100%; object-fit: cover;">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="partners" class="section-padding partners-section">
+  <div class="container">
+    <div class="grid-2-col">
+      <div class="partners-content">
+        <h2 class="partners-heading">Who We Work With</h2>
+      </div>
+      <div class="partners-list-container">
+        <ul class="partners-list">
+          <li><img src="images/9204_62943.svg" alt="Icon"><span>Cement manufacturers pursuing net-zero goals.</span></li>
+          <li><img src="images/9204_62947.svg" alt="Icon"><span>Steel producers aiming to cut furnace emissions.</span></li>
+          <li><img src="images/9204_62951.svg" alt="Icon"><span>Power utilities transitioning to low-carbon generation.</span></li>
+          <li><img src="images/9204_62955.svg" alt="Icon"><span>Chemical manufacturers seeking CO₂ as a feedstock.</span></li>
+          <li><img src="images/9204_62959.svg" alt="Icon"><span>Governments funding low-carbon infrastructure and climate resilience projects.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="cta" class="section-padding cta-section">
+  <div class="container text-center">
+    <h2 class="cta-heading">Let’s build the future without<br>building more<br>emissions.</h2>
+    <a href="#contact" class="button-cta">Contact Us</a>
+  </div>
+</section>
+<section id="contact" class="section-padding">
+  <div class="container contact-container">
+    <div class="contact-top-content">
+      <div class="contact-title">
+        <h2 class="contact-heading">Get in Touch</h2>
+      </div>
+      <div class="contact-info-list">
+        <div class="contact-info-item">
+          <img src="images/9204_62683.svg" alt="Email icon">
+          <div class="contact-info-text">
+            <h3>Email</h3>
+            <a href="mailto:founder@qarbonn.com">founder@qarbonn.com</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <img src="images/9204_62688.svg" alt="Phone icon">
+          <div class="contact-info-text">
+            <h3>Let’s Talk</h3>
+            <p>We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <img src="images/9204_62693.svg" alt="Location icon">
+          <div class="contact-info-text">
+            <h3>Where We Build</h3>
+            <p>Based in California. Building globally.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-map-image">
+      <img src="images/0824388feb7a8bf5cd516d3e6a1d01e1b99a0aef.png" alt="Map of a city with network connections">
+    </div>
+  </div>
+</section>
+<section id="footer" class="footer-section">
+  <div class="container">
+    <footer class="footer-content">
+      <div class="footer-top">
+        <a href="#" class="footer-logo">
+          <img src="images/cc4d5c7126ae69c2a3402fac14d39920d959a843.png" alt="Company Logo">
+        </a>
+        <nav class="footer-nav">
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#why-now">Why Now</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#benefits">Benifits</a></li>
+            <li><a href="#partners">Industries</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <hr class="footer-divider">
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2025 Qarbonn. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+</section>
+</body>
+</html>
+  </div>
+</body>
